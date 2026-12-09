@@ -366,30 +366,6 @@
     "primer_comentario": "¿Tienes una clínica? Comenta CLÍNICA y te hacemos la cuenta de la tuya."
   },
   {
-    "video": "A1-ideas",
-    "publicar": "2026-12-11 19:00",
-    "archivo": "2026-12-04_20_A1.mp4",
-    "caption": "Si tu restaurante pierde dos reservas cada fin de semana, son más de 10.400 € al año: 2 mesas de 4, a 25 € por cabeza, 52 semanas. Y siempre pasa igual: suena el teléfono en pleno servicio y nadie puede cogerlo. Por eso montamos una recepcionista que contesta siempre, mira las mesas libres y apunta la reserva. Tú solo abres la lista.\n\n¿Cuántas llamadas se te quedan sin coger un sábado por la noche?\n\n👉 Comenta MESA y te la enseñamos funcionando en tu restaurante, sin compromiso.\n\n#hosteleria #restaurantes #reservas #dueñosderestaurantes #bares",
-    "primer_comentario": "Si tienes restaurante: comenta MESA y te enseñamos la recepcionista que coge las llamadas y apunta las reservas por ti.",
-    "canales": [
-      "ig-ideas",
-      "shorts-ideas",
-      "fb-ideas"
-    ]
-  },
-  {
-    "video": "V2R-ideas",
-    "publicar": "2026-12-12 19:00",
-    "archivo": "2026-12-03_20_V2R.mp4",
-    "caption": "Tres de la mañana. Alguien escribe al WhatsApp del bar: mesa para 14 el sábado, uno es celíaco y otro viene con perro. El dueño está durmiendo, pero el bar contesta al momento: hay sitio en la terraza, el perro es bienvenido y aquí tienes el menú sin gluten. Reserva hecha. Por la mañana, Nuria abre la tablet y ya lo tiene apuntado.\n\n¿Cuántos mensajes se quedan sin contestar en tu bar cuando cierras?\n\n👉 Comenta RESERVA y te enseñamos cómo quedaría en tu bar, sin compromiso.\n\n#hosteleria #restaurantes #bares #dueñosdebares #reservas",
-    "primer_comentario": "Si tienes bar o restaurante: comenta RESERVA y te enseñamos cómo contestaría el WhatsApp de tu bar a cualquier hora.",
-    "canales": [
-      "ig-ideas",
-      "shorts-ideas",
-      "fb-ideas"
-    ]
-  },
-  {
     "video": "HR4",
     "publicar": "2026-12-06 14:00",
     "archivo": "2026-12-06_14_HR4.mp4",
@@ -484,5 +460,29 @@
       "shorts-ideas",
       "fb-ideas"
     ]
+  },
+  {
+    "video": "I01",
+    "publicar": "2026-12-11 19:00",
+    "archivo": "2026-12-11_19_I01-ideas.mp4",
+    "caption": "Una clínica de fisio con tres fisios puede perder casi 10.000 € al año, y no por falta de pacientes. Dos huecos a la semana por fisio que nadie llena, a 35 € la sesión, durante 46 semanas: 9.660 € (cuenta de ejemplo).\n\nMartes, ocho de la tarde. Lucía acaba con el último paciente y tiene cuatro audios de WhatsApp. Uno cancela la cita de mañana a las 10, y ese hueco se queda vacío.\n\nLo que montaríamos:\n1. El paciente cambia su cita desde el móvil, a cualquier hora y sin llamar.\n2. Si alguien cancela, el hueco se ofrece solo a la lista de espera.\n3. Cuando le quedan dos sesiones del bono, le llega el aviso para renovarlo con un toque.\n\n¿Cuántos huecos se te quedan vacíos a la semana?\n\n👉 Comenta FISIO y te hacemos la cuenta de la tuya.\n\n#fisioterapia #fisioterapeutas #clinicadefisioterapia #pymes #negocios",
+    "canales": [
+      "ig-ideas",
+      "shorts-ideas",
+      "fb-ideas"
+    ],
+    "primer_comentario": "¿Tienes una clínica de fisio? Comenta FISIO y te hacemos la cuenta de los huecos que se te quedan vacíos."
+  },
+  {
+    "video": "I02",
+    "publicar": "2026-12-12 19:00",
+    "archivo": "2026-12-12_19_I02-ideas.mp4",
+    "caption": "Una clínica veterinaria puede perder más de 13.000 € al año en vacunas que nadie recuerda. 1.500 mascotas en la ficha y una de cada cinco no vuelve a la vacuna del año: 300 vacunas a 45 € son 13.500 € (cuenta de ejemplo).\n\nA Toby le tocaba la vacuna en octubre. Su dueña se olvidó, y en noviembre se la pusieron en la clínica que le pilla de camino. Andrea no tiene un rato para llamar a 1.500 dueños.\n\nLo que montaríamos:\n1. El aviso de la vacuna sale solo por WhatsApp, con el nombre de la mascota y un botón para pedir cita.\n2. El dueño elige la hora desde el móvil.\n3. La cartilla de vacunas, siempre al día en su móvil.\n\n👉 Comenta VACUNA y te hacemos la cuenta de la tuya.\n\n#veterinaria #clinicaveterinaria #veterinarios #pymes #negocios",
+    "canales": [
+      "ig-ideas",
+      "shorts-ideas",
+      "fb-ideas"
+    ],
+    "primer_comentario": "¿Tienes una clínica veterinaria? Comenta VACUNA y te hacemos la cuenta de las vacunas que se te escapan."
   }
 ]
